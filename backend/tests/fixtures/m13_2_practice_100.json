@@ -1,0 +1,2297 @@
+{
+  "dataset_type": "practice_synthetic_100",
+  "counts_toward_real_holdout_quota": false,
+  "disclaimer": "100 synthetic practice scenarios parsed from TrustTrace_M13.2_100_Synthetic_Practice_Cases.pdf. NOT real-world validation data and NOT counted toward the 100-case real-world holdout.",
+  "reference_date": "2026-12-26",
+  "cases": [
+    {
+      "id": "TT-SYN-001",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An official careers page lists the role, location, eligibility, stipend and closing date. The application form is linked from that page.",
+      "submitted_text": "Organization: OrbitWorks\nProgram: Data Analyst Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://orbitworks.example.org/opportunity/tt-syn-001",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "OrbitWorks",
+          "url": "https://orbitworks.example.org/opportunity/tt-syn-001",
+          "title": "Data Analyst Intern \u2014 OrbitWorks",
+          "snippet": "Official listing.",
+          "content_text": "Organization: OrbitWorks\nProgram: Data Analyst Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-002",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official program page describes the cohort, selection stages, dates and eligibility. A matching application form is linked.",
+      "submitted_text": "Organization: CloudHarbor Studio\nProgram: Frontend Engineering Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://cloudharborstudio.example.org/opportunity/tt-syn-002",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CloudHarbor Studio",
+          "url": "https://cloudharborstudio.example.org/opportunity/tt-syn-002",
+          "title": "Frontend Engineering Intern \u2014 CloudHarbor Studio",
+          "snippet": "Official listing.",
+          "content_text": "Organization: CloudHarbor Studio\nProgram: Frontend Engineering Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-003",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A university department page and the named research lab independently publish matching fellowship details and contact information.",
+      "submitted_text": "Organization: GreenCircuit\nProgram: Cloud Support Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://greencircuit.example.org/opportunity/tt-syn-003",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "GreenCircuit",
+          "url": "https://greencircuit.example.org/opportunity/tt-syn-003",
+          "title": "Cloud Support Intern \u2014 GreenCircuit",
+          "snippet": "Official listing.",
+          "content_text": "Organization: GreenCircuit\nProgram: Cloud Support Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "GreenCircuit",
+          "url": "https://dept.univ-greencircuit.ac.in/tt-syn-003",
+          "title": "University Notice: Cloud Support Intern at GreenCircuit",
+          "snippet": "Independent department corroboration.",
+          "content_text": "Organization: GreenCircuit\nProgram: Cloud Support Intern\nStipend: INR 18,000/month\nDeadline: 2027-02-15",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-004",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official event page publishes rules, schedule, prizes, fee status and organizer contact. Registration is linked by the organizer.",
+      "submitted_text": "Organization: PixelRoute\nProgram: Product Design Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://pixelroute.example.org/opportunity/tt-syn-004",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "PixelRoute",
+          "url": "https://pixelroute.example.org/opportunity/tt-syn-004",
+          "title": "Product Design Intern \u2014 PixelRoute",
+          "snippet": "Official listing.",
+          "content_text": "Organization: PixelRoute\nProgram: Product Design Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-005",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The foundation's official scholarship page states award amount, eligibility, required documents and deadline.",
+      "submitted_text": "Organization: SignalNest\nProgram: Backend Developer Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://signalnest.example.org/opportunity/tt-syn-005",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "SignalNest",
+          "url": "https://signalnest.example.org/opportunity/tt-syn-005",
+          "title": "Backend Developer Intern \u2014 SignalNest",
+          "snippet": "Official listing.",
+          "content_text": "Organization: SignalNest\nProgram: Backend Developer Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-006",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An official careers page lists the role, location, eligibility, stipend and closing date. The application form is linked from that page.",
+      "submitted_text": "Organization: MosaicWare\nProgram: Student Ambassador\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://mosaicware.example.org/opportunity/tt-syn-006",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mosaicware.example.org/opportunity/tt-syn-006",
+          "title": "Student Ambassador \u2014 MosaicWare",
+          "snippet": "Official listing.",
+          "content_text": "Organization: MosaicWare\nProgram: Student Ambassador\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-007",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official program page describes the cohort, selection stages, dates and eligibility. A matching application form is linked.",
+      "submitted_text": "Organization: Cedar Analytics\nProgram: Open-Source Contributor Program\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://cedaranalytics.example.org/opportunity/tt-syn-007",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Cedar Analytics",
+          "url": "https://cedaranalytics.example.org/opportunity/tt-syn-007",
+          "title": "Open-Source Contributor Program \u2014 Cedar Analytics",
+          "snippet": "Official listing.",
+          "content_text": "Organization: Cedar Analytics\nProgram: Open-Source Contributor Program\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-008",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A university department page and the named research lab independently publish matching fellowship details and contact information.",
+      "submitted_text": "Organization: OpenField Technologies\nProgram: National Student Buildathon\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://openfieldtechnologies.example.org/opportunity/tt-syn-008",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "OpenField Technologies",
+          "url": "https://openfieldtechnologies.example.org/opportunity/tt-syn-008",
+          "title": "National Student Buildathon \u2014 OpenField Technologies",
+          "snippet": "Official listing.",
+          "content_text": "Organization: OpenField Technologies\nProgram: National Student Buildathon\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "OpenField Technologies",
+          "url": "https://dept.univ-openfieldtechnologies.ac.in/tt-syn-008",
+          "title": "University Notice: National Student Buildathon at OpenField Technologies",
+          "snippet": "Independent department corroboration.",
+          "content_text": "Organization: OpenField Technologies\nProgram: National Student Buildathon\nStipend: INR 18,000/month\nDeadline: 2027-02-15",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-009",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official event page publishes rules, schedule, prizes, fee status and organizer contact. Registration is linked by the organizer.",
+      "submitted_text": "Organization: PrismForge\nProgram: Women in Computing Scholarship\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://prismforge.example.org/opportunity/tt-syn-009",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "PrismForge",
+          "url": "https://prismforge.example.org/opportunity/tt-syn-009",
+          "title": "Women in Computing Scholarship \u2014 PrismForge",
+          "snippet": "Official listing.",
+          "content_text": "Organization: PrismForge\nProgram: Women in Computing Scholarship\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-010",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The foundation's official scholarship page states award amount, eligibility, required documents and deadline.",
+      "submitted_text": "Organization: Skybridge Digital\nProgram: Open Data Research Fellowship\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://skybridgedigital.example.org/opportunity/tt-syn-010",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Skybridge Digital",
+          "url": "https://skybridgedigital.example.org/opportunity/tt-syn-010",
+          "title": "Open Data Research Fellowship \u2014 Skybridge Digital",
+          "snippet": "Official listing.",
+          "content_text": "Organization: Skybridge Digital\nProgram: Open Data Research Fellowship\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-011",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An official careers page lists the role, location, eligibility, stipend and closing date. The application form is linked from that page.",
+      "submitted_text": "Organization: TerraByte\nProgram: Applied AI Certificate Cohort\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://terrabyte.example.org/opportunity/tt-syn-011",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "TerraByte",
+          "url": "https://terrabyte.example.org/opportunity/tt-syn-011",
+          "title": "Applied AI Certificate Cohort \u2014 TerraByte",
+          "snippet": "Official listing.",
+          "content_text": "Organization: TerraByte\nProgram: Applied AI Certificate Cohort\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-012",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official program page describes the cohort, selection stages, dates and eligibility. A matching application form is linked.",
+      "submitted_text": "Organization: KiteLine Research\nProgram: Young Researchers Grant\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://kitelineresearch.example.org/opportunity/tt-syn-012",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "KiteLine Research",
+          "url": "https://kitelineresearch.example.org/opportunity/tt-syn-012",
+          "title": "Young Researchers Grant \u2014 KiteLine Research",
+          "snippet": "Official listing.",
+          "content_text": "Organization: KiteLine Research\nProgram: Young Researchers Grant\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-013",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A university department page and the named research lab independently publish matching fellowship details and contact information.",
+      "submitted_text": "Organization: BlueKite Systems\nProgram: Python Developer Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://bluekitesystems.example.org/opportunity/tt-syn-013",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "BlueKite Systems",
+          "url": "https://bluekitesystems.example.org/opportunity/tt-syn-013",
+          "title": "Python Developer Intern \u2014 BlueKite Systems",
+          "snippet": "Official listing.",
+          "content_text": "Organization: BlueKite Systems\nProgram: Python Developer Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "BlueKite Systems",
+          "url": "https://dept.univ-bluekitesystems.ac.in/tt-syn-013",
+          "title": "University Notice: Python Developer Intern at BlueKite Systems",
+          "snippet": "Independent department corroboration.",
+          "content_text": "Organization: BlueKite Systems\nProgram: Python Developer Intern\nStipend: INR 18,000/month\nDeadline: 2027-02-15",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-014",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official event page publishes rules, schedule, prizes, fee status and organizer contact. Registration is linked by the organizer.",
+      "submitted_text": "Organization: Riverstone Robotics\nProgram: Machine Learning Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://riverstonerobotics.example.org/opportunity/tt-syn-014",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Riverstone Robotics",
+          "url": "https://riverstonerobotics.example.org/opportunity/tt-syn-014",
+          "title": "Machine Learning Intern \u2014 Riverstone Robotics",
+          "snippet": "Official listing.",
+          "content_text": "Organization: Riverstone Robotics\nProgram: Machine Learning Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-015",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The foundation's official scholarship page states award amount, eligibility, required documents and deadline.",
+      "submitted_text": "Organization: MapleStack\nProgram: Cybersecurity Trainee\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://maplestack.example.org/opportunity/tt-syn-015",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "MapleStack",
+          "url": "https://maplestack.example.org/opportunity/tt-syn-015",
+          "title": "Cybersecurity Trainee \u2014 MapleStack",
+          "snippet": "Official listing.",
+          "content_text": "Organization: MapleStack\nProgram: Cybersecurity Trainee\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-016",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An official careers page lists the role, location, eligibility, stipend and closing date. The application form is linked from that page.",
+      "submitted_text": "Organization: CopperLeaf AI\nProgram: Research Assistant\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://copperleafai.example.org/opportunity/tt-syn-016",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CopperLeaf AI",
+          "url": "https://copperleafai.example.org/opportunity/tt-syn-016",
+          "title": "Research Assistant \u2014 CopperLeaf AI",
+          "snippet": "Official listing.",
+          "content_text": "Organization: CopperLeaf AI\nProgram: Research Assistant\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-017",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official program page describes the cohort, selection stages, dates and eligibility. A matching application form is linked.",
+      "submitted_text": "Organization: CodeHarbor\nProgram: QA Automation Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://codeharbor.example.org/opportunity/tt-syn-017",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CodeHarbor",
+          "url": "https://codeharbor.example.org/opportunity/tt-syn-017",
+          "title": "QA Automation Intern \u2014 CodeHarbor",
+          "snippet": "Official listing.",
+          "content_text": "Organization: CodeHarbor\nProgram: QA Automation Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-018",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A university department page and the named research lab independently publish matching fellowship details and contact information.",
+      "submitted_text": "Organization: AsterWorks\nProgram: AI Research Fellow\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://asterworks.example.org/opportunity/tt-syn-018",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "AsterWorks",
+          "url": "https://asterworks.example.org/opportunity/tt-syn-018",
+          "title": "AI Research Fellow \u2014 AsterWorks",
+          "snippet": "Official listing.",
+          "content_text": "Organization: AsterWorks\nProgram: AI Research Fellow\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "AsterWorks",
+          "url": "https://dept.univ-asterworks.ac.in/tt-syn-018",
+          "title": "University Notice: AI Research Fellow at AsterWorks",
+          "snippet": "Independent department corroboration.",
+          "content_text": "Organization: AsterWorks\nProgram: AI Research Fellow\nStipend: INR 18,000/month\nDeadline: 2027-02-15",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-019",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official event page publishes rules, schedule, prizes, fee status and organizer contact. Registration is linked by the organizer.",
+      "submitted_text": "Organization: Northstar Labs\nProgram: Campus Innovation Fellow\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://northstarlabs.example.org/opportunity/tt-syn-019",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Northstar Labs",
+          "url": "https://northstarlabs.example.org/opportunity/tt-syn-019",
+          "title": "Campus Innovation Fellow \u2014 Northstar Labs",
+          "snippet": "Official listing.",
+          "content_text": "Organization: Northstar Labs\nProgram: Campus Innovation Fellow\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-020",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The foundation's official scholarship page states award amount, eligibility, required documents and deadline.",
+      "submitted_text": "Organization: BrightPath Foundation\nProgram: Full-Stack Development Intern\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://brightpathfoundation.example.org/opportunity/tt-syn-020",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "BrightPath Foundation",
+          "url": "https://brightpathfoundation.example.org/opportunity/tt-syn-020",
+          "title": "Full-Stack Development Intern \u2014 BrightPath Foundation",
+          "snippet": "Official listing.",
+          "content_text": "Organization: BrightPath Foundation\nProgram: Full-Stack Development Intern\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-021",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An official careers page lists the role, location, eligibility, stipend and closing date. The application form is linked from that page.",
+      "submitted_text": "Organization: Vertex Learning Collective\nProgram: Emerging Developers Fellowship\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://vertexlearningcollective.example.org/opportunity/tt-syn-021",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Vertex Learning Collective",
+          "url": "https://vertexlearningcollective.example.org/opportunity/tt-syn-021",
+          "title": "Emerging Developers Fellowship \u2014 Vertex Learning Collective",
+          "snippet": "Official listing.",
+          "content_text": "Organization: Vertex Learning Collective\nProgram: Emerging Developers Fellowship\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-022",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official program page describes the cohort, selection stages, dates and eligibility. A matching application form is linked.",
+      "submitted_text": "Organization: DataSpring Institute\nProgram: Rural Innovation Challenge\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://dataspringinstitute.example.org/opportunity/tt-syn-022",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "DataSpring Institute",
+          "url": "https://dataspringinstitute.example.org/opportunity/tt-syn-022",
+          "title": "Rural Innovation Challenge \u2014 DataSpring Institute",
+          "snippet": "Official listing.",
+          "content_text": "Organization: DataSpring Institute\nProgram: Rural Innovation Challenge\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-023",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A university department page and the named research lab independently publish matching fellowship details and contact information.",
+      "submitted_text": "Organization: NovaGrid\nProgram: Campus Tech Ambassador Program\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://novagrid.example.org/opportunity/tt-syn-023",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "NovaGrid",
+          "url": "https://novagrid.example.org/opportunity/tt-syn-023",
+          "title": "Campus Tech Ambassador Program \u2014 NovaGrid",
+          "snippet": "Official listing.",
+          "content_text": "Organization: NovaGrid\nProgram: Campus Tech Ambassador Program\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "NovaGrid",
+          "url": "https://dept.univ-novagrid.ac.in/tt-syn-023",
+          "title": "University Notice: Campus Tech Ambassador Program at NovaGrid",
+          "snippet": "Independent department corroboration.",
+          "content_text": "Organization: NovaGrid\nProgram: Campus Tech Ambassador Program\nStipend: INR 18,000/month\nDeadline: 2027-02-15",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-024",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official event page publishes rules, schedule, prizes, fee status and organizer contact. Registration is linked by the organizer.",
+      "submitted_text": "Organization: LumenTrail\nProgram: Climate Technology Hackathon\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://lumentrail.example.org/opportunity/tt-syn-024",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "LumenTrail",
+          "url": "https://lumentrail.example.org/opportunity/tt-syn-024",
+          "title": "Climate Technology Hackathon \u2014 LumenTrail",
+          "snippet": "Official listing.",
+          "content_text": "Organization: LumenTrail\nProgram: Climate Technology Hackathon\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-025",
+      "category": "genuine_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The foundation's official scholarship page states award amount, eligibility, required documents and deadline.",
+      "submitted_text": "Organization: Juniper Labs\nProgram: Digital Skills Internship\nStipend: INR 18,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 2027-02-15\nApplication: https://juniperlabs.example.org/opportunity/tt-syn-025",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Juniper Labs",
+          "url": "https://juniperlabs.example.org/opportunity/tt-syn-025",
+          "title": "Digital Skills Internship \u2014 Juniper Labs",
+          "snippet": "Official listing.",
+          "content_text": "Organization: Juniper Labs\nProgram: Digital Skills Internship\nStipend: INR 18,000/month\nDuration: 3 months\nApplication fee: None\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-026",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster promises a guaranteed job to every applicant after a 'verification fee'. No official vacancy or employer application route is provided.",
+      "submitted_text": "Organization: OrbitWorks\nProgram: Data Analyst Intern\nRegistration fee: INR 499\nGuaranteed job to every applicant after paying verification fee.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-027",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The recruiter asks applicants to transfer money to a personal payment ID to unlock an interview. The employer has no matching vacancy page.",
+      "submitted_text": "Organization: CloudHarbor Studio\nProgram: Frontend Engineering Intern\nRegistration fee: INR 250\nTransfer money to personal UPI ID to unlock an interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-028",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An advertisement promises an unusually high stipend for a few hours of work but gives no duties, supervisor or verifiable company address.",
+      "submitted_text": "Organization: GreenCircuit\nProgram: Cloud Support Intern\nStipend: INR 150,000/month\nGuaranteed earnings for a few hours of work. No duties or address listed.",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-029",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "Applicants must submit bank credentials through an unrelated file-sharing form before any interview.",
+      "submitted_text": "Organization: PixelRoute\nProgram: Product Design Intern\nSubmit bank credentials through https://docs-share.example/upload before interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-030",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A course claims international accreditation but supplies no accreditor name, registration number or official accreditation record.",
+      "submitted_text": "Organization: SignalNest\nProgram: Backend Developer Intern\nClaim: Internationally accredited qualification. No accreditor name or record provided.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-031",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster promises a guaranteed job to every applicant after a 'verification fee'. No official vacancy or employer application route is provided.",
+      "submitted_text": "Organization: MosaicWare\nProgram: Student Ambassador\nRegistration fee: INR 499\nGuaranteed job to every applicant after paying verification fee.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-032",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The recruiter asks applicants to transfer money to a personal payment ID to unlock an interview. The employer has no matching vacancy page.",
+      "submitted_text": "Organization: Cedar Analytics\nProgram: Open-Source Contributor Program\nRegistration fee: INR 250\nTransfer money to personal UPI ID to unlock an interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-033",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An advertisement promises an unusually high stipend for a few hours of work but gives no duties, supervisor or verifiable company address.",
+      "submitted_text": "Organization: OpenField Technologies\nProgram: National Student Buildathon\nStipend: INR 150,000/month\nGuaranteed earnings for a few hours of work. No duties or address listed.",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-034",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "Applicants must submit bank credentials through an unrelated file-sharing form before any interview.",
+      "submitted_text": "Organization: PrismForge\nProgram: Women in Computing Scholarship\nSubmit bank credentials through https://docs-share.example/upload before interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-035",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A course claims international accreditation but supplies no accreditor name, registration number or official accreditation record.",
+      "submitted_text": "Organization: Skybridge Digital\nProgram: Open Data Research Fellowship\nClaim: Internationally accredited qualification. No accreditor name or record provided.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-036",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster promises a guaranteed job to every applicant after a 'verification fee'. No official vacancy or employer application route is provided.",
+      "submitted_text": "Organization: TerraByte\nProgram: Applied AI Certificate Cohort\nRegistration fee: INR 499\nGuaranteed job to every applicant after paying verification fee.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-037",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The recruiter asks applicants to transfer money to a personal payment ID to unlock an interview. The employer has no matching vacancy page.",
+      "submitted_text": "Organization: KiteLine Research\nProgram: Young Researchers Grant\nRegistration fee: INR 250\nTransfer money to personal UPI ID to unlock an interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-038",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An advertisement promises an unusually high stipend for a few hours of work but gives no duties, supervisor or verifiable company address.",
+      "submitted_text": "Organization: BlueKite Systems\nProgram: Python Developer Intern\nStipend: INR 150,000/month\nGuaranteed earnings for a few hours of work. No duties or address listed.",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-039",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "Applicants must submit bank credentials through an unrelated file-sharing form before any interview.",
+      "submitted_text": "Organization: Riverstone Robotics\nProgram: Machine Learning Intern\nSubmit bank credentials through https://docs-share.example/upload before interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-040",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A course claims international accreditation but supplies no accreditor name, registration number or official accreditation record.",
+      "submitted_text": "Organization: MapleStack\nProgram: Cybersecurity Trainee\nClaim: Internationally accredited qualification. No accreditor name or record provided.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-041",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster promises a guaranteed job to every applicant after a 'verification fee'. No official vacancy or employer application route is provided.",
+      "submitted_text": "Organization: CopperLeaf AI\nProgram: Research Assistant\nRegistration fee: INR 499\nGuaranteed job to every applicant after paying verification fee.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-042",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The recruiter asks applicants to transfer money to a personal payment ID to unlock an interview. The employer has no matching vacancy page.",
+      "submitted_text": "Organization: CodeHarbor\nProgram: QA Automation Intern\nRegistration fee: INR 250\nTransfer money to personal UPI ID to unlock an interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-043",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An advertisement promises an unusually high stipend for a few hours of work but gives no duties, supervisor or verifiable company address.",
+      "submitted_text": "Organization: AsterWorks\nProgram: AI Research Fellow\nStipend: INR 150,000/month\nGuaranteed earnings for a few hours of work. No duties or address listed.",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-044",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "Applicants must submit bank credentials through an unrelated file-sharing form before any interview.",
+      "submitted_text": "Organization: Northstar Labs\nProgram: Campus Innovation Fellow\nSubmit bank credentials through https://docs-share.example/upload before interview.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-045",
+      "category": "fraudulent_opportunities",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A course claims international accreditation but supplies no accreditor name, registration number or official accreditation record.",
+      "submitted_text": "Organization: BrightPath Foundation\nProgram: Full-Stack Development Intern\nClaim: Internationally accredited qualification. No accreditor name or record provided.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-046",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A social account copies a technology brand's logo and announces an internship, but the application domain is unrelated and no matching official vacancy exists.",
+      "submitted_text": "Organization: CopperLeaf AI\nProgram: Applied AI Certificate Cohort\nApplication: https://unrelated-promo-copperleafai.example.net/apply",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CopperLeaf AI",
+          "url": "https://copperleafai.example.org/opportunity/tt-syn-046",
+          "title": "CopperLeaf AI Official Careers",
+          "snippet": "No matching vacancy listed.",
+          "content_text": "Organization: CopperLeaf AI\nOfficial careers page. No matching vacancy.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-047",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A lookalike domain changes one character in an established organization's name and requests scholarship applications.",
+      "submitted_text": "Organization: CodeHarbor\nProgram: Young Researchers Grant\nApplication: https://c0deharbor.example.org/apply",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-048",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An event claims an official university partnership. The university lists no such partnership and the organizer cannot provide confirmation.",
+      "submitted_text": "Organization: AsterWorks\nProgram: Python Developer Intern\nClaim: Official university partnership.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-049",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A recruiter profile uses a real employee's name and photo but communicates from an unrelated free email account.",
+      "submitted_text": "Organization: Northstar Labs\nProgram: Machine Learning Intern\nContact: recruiter.northstarlabs@gmail.com",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-050",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An ambassador program uses a nonprofit's name and requests payment. The nonprofit's official site says applicants are never charged.",
+      "submitted_text": "Organization: BrightPath Foundation\nProgram: Cybersecurity Trainee\nRegistration fee: INR 499\nApplication: https://brightpathfoundation-ambassador.example.net/pay",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "BrightPath Foundation",
+          "url": "https://brightpathfoundation.example.org/opportunity/tt-syn-050",
+          "title": "BrightPath Foundation Official Notice",
+          "snippet": "Applicants are never charged.",
+          "content_text": "Organization: BrightPath Foundation\nApplication fee: Free (applicants are never charged).",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-051",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A social account copies a technology brand's logo and announces an internship, but the application domain is unrelated and no matching official vacancy exists.",
+      "submitted_text": "Organization: Vertex Learning Collective\nProgram: Research Assistant\nApplication: https://unrelated-promo-vertexlearningcollective.example.net/apply",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Vertex Learning Collective",
+          "url": "https://vertexlearningcollective.example.org/opportunity/tt-syn-051",
+          "title": "Vertex Learning Collective Official Careers",
+          "snippet": "No matching vacancy listed.",
+          "content_text": "Organization: Vertex Learning Collective\nOfficial careers page. No matching vacancy.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-052",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A lookalike domain changes one character in an established organization's name and requests scholarship applications.",
+      "submitted_text": "Organization: DataSpring Institute\nProgram: QA Automation Intern\nApplication: https://dataspr1nginstitute.example.org/apply",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-053",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An event claims an official university partnership. The university lists no such partnership and the organizer cannot provide confirmation.",
+      "submitted_text": "Organization: NovaGrid\nProgram: AI Research Fellow\nClaim: Official university partnership.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-054",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A recruiter profile uses a real employee's name and photo but communicates from an unrelated free email account.",
+      "submitted_text": "Organization: LumenTrail\nProgram: Campus Innovation Fellow\nContact: recruiter.lumentrail@gmail.com",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-055",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An ambassador program uses a nonprofit's name and requests payment. The nonprofit's official site says applicants are never charged.",
+      "submitted_text": "Organization: Juniper Labs\nProgram: Full-Stack Development Intern\nRegistration fee: INR 499\nApplication: https://juniperlabs-ambassador.example.net/pay",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Juniper Labs",
+          "url": "https://juniperlabs.example.org/opportunity/tt-syn-055",
+          "title": "Juniper Labs Official Notice",
+          "snippet": "Applicants are never charged.",
+          "content_text": "Organization: Juniper Labs\nApplication fee: Free (applicants are never charged).",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-056",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A social account copies a technology brand's logo and announces an internship, but the application domain is unrelated and no matching official vacancy exists.",
+      "submitted_text": "Organization: OrbitWorks\nProgram: Emerging Developers Fellowship\nApplication: https://unrelated-promo-orbitworks.example.net/apply",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "OrbitWorks",
+          "url": "https://orbitworks.example.org/opportunity/tt-syn-056",
+          "title": "OrbitWorks Official Careers",
+          "snippet": "No matching vacancy listed.",
+          "content_text": "Organization: OrbitWorks\nOfficial careers page. No matching vacancy.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-057",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A lookalike domain changes one character in an established organization's name and requests scholarship applications.",
+      "submitted_text": "Organization: CloudHarbor Studio\nProgram: Rural Innovation Challenge\nApplication: https://cl0udharborstudio.example.org/apply",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-058",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An event claims an official university partnership. The university lists no such partnership and the organizer cannot provide confirmation.",
+      "submitted_text": "Organization: GreenCircuit\nProgram: Campus Tech Ambassador Program\nClaim: Official university partnership.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-059",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A recruiter profile uses a real employee's name and photo but communicates from an unrelated free email account.",
+      "submitted_text": "Organization: PixelRoute\nProgram: Climate Technology Hackathon\nContact: recruiter.pixelroute@gmail.com",
+      "expected_verdict": "needs_verification",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-060",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "An ambassador program uses a nonprofit's name and requests payment. The nonprofit's official site says applicants are never charged.",
+      "submitted_text": "Organization: SignalNest\nProgram: Digital Skills Internship\nRegistration fee: INR 499\nApplication: https://signalnest-ambassador.example.net/pay",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "SignalNest",
+          "url": "https://signalnest.example.org/opportunity/tt-syn-060",
+          "title": "SignalNest Official Notice",
+          "snippet": "Applicants are never charged.",
+          "content_text": "Organization: SignalNest\nApplication fee: Free (applicants are never charged).",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-061",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official listing is genuine, but its deadline passed last month and the page says applications are closed.",
+      "submitted_text": "Organization: Vertex Learning Collective\nProgram: Student Ambassador\nDeadline: 2026-11-15\nApplication: https://vertexlearningcollective.example.org/opportunity/tt-syn-061",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Vertex Learning Collective",
+          "url": "https://vertexlearningcollective.example.org/opportunity/tt-syn-061",
+          "title": "Student Ambassador \u2014 Vertex Learning Collective (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: Vertex Learning Collective\nProgram: Student Ambassador\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-062",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A scholarship page from a previous academic year is reshared as open this year. No new cycle is announced.",
+      "submitted_text": "Organization: DataSpring Institute\nProgram: Open-Source Contributor Program\nDeadline: 2026-11-15\nApplication: https://dataspringinstitute.example.org/opportunity/tt-syn-062",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "DataSpring Institute",
+          "url": "https://dataspringinstitute.example.org/opportunity/tt-syn-062",
+          "title": "Open-Source Contributor Program \u2014 DataSpring Institute (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: DataSpring Institute\nProgram: Open-Source Contributor Program\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-063",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official page confirms registration closed and the event has already taken place.",
+      "submitted_text": "Organization: NovaGrid\nProgram: National Student Buildathon\nDeadline: 2026-11-15\nApplication: https://novagrid.example.org/opportunity/tt-syn-063",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "NovaGrid",
+          "url": "https://novagrid.example.org/opportunity/tt-syn-063",
+          "title": "National Student Buildathon \u2014 NovaGrid (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: NovaGrid\nProgram: National Student Buildathon\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-064",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A job remains indexed in search results, but the official application page says the vacancy is closed.",
+      "submitted_text": "Organization: LumenTrail\nProgram: Women in Computing Scholarship\nDeadline: 2026-11-15\nApplication: https://lumentrail.example.org/opportunity/tt-syn-064",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "LumenTrail",
+          "url": "https://lumentrail.example.org/opportunity/tt-syn-064",
+          "title": "Women in Computing Scholarship \u2014 LumenTrail (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: LumenTrail\nProgram: Women in Computing Scholarship\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-065",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An old poster advertises a fellowship deadline from the previous intake. The organizer confirms the cohort is complete.",
+      "submitted_text": "Organization: Juniper Labs\nProgram: Open Data Research Fellowship\nDeadline: 2026-11-15\nApplication: https://juniperlabs.example.org/opportunity/tt-syn-065",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Juniper Labs",
+          "url": "https://juniperlabs.example.org/opportunity/tt-syn-065",
+          "title": "Open Data Research Fellowship \u2014 Juniper Labs (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: Juniper Labs\nProgram: Open Data Research Fellowship\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-066",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The official listing is genuine, but its deadline passed last month and the page says applications are closed.",
+      "submitted_text": "Organization: OrbitWorks\nProgram: Applied AI Certificate Cohort\nDeadline: 2026-11-15\nApplication: https://orbitworks.example.org/opportunity/tt-syn-066",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "OrbitWorks",
+          "url": "https://orbitworks.example.org/opportunity/tt-syn-066",
+          "title": "Applied AI Certificate Cohort \u2014 OrbitWorks (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: OrbitWorks\nProgram: Applied AI Certificate Cohort\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-067",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A scholarship page from a previous academic year is reshared as open this year. No new cycle is announced.",
+      "submitted_text": "Organization: CloudHarbor Studio\nProgram: Young Researchers Grant\nDeadline: 2026-11-15\nApplication: https://cloudharborstudio.example.org/opportunity/tt-syn-067",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CloudHarbor Studio",
+          "url": "https://cloudharborstudio.example.org/opportunity/tt-syn-067",
+          "title": "Young Researchers Grant \u2014 CloudHarbor Studio (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: CloudHarbor Studio\nProgram: Young Researchers Grant\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-068",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The organizer's official page confirms registration closed and the event has already taken place.",
+      "submitted_text": "Organization: GreenCircuit\nProgram: Python Developer Intern\nDeadline: 2026-11-15\nApplication: https://greencircuit.example.org/opportunity/tt-syn-068",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "GreenCircuit",
+          "url": "https://greencircuit.example.org/opportunity/tt-syn-068",
+          "title": "Python Developer Intern \u2014 GreenCircuit (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: GreenCircuit\nProgram: Python Developer Intern\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-069",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A job remains indexed in search results, but the official application page says the vacancy is closed.",
+      "submitted_text": "Organization: PixelRoute\nProgram: Machine Learning Intern\nDeadline: 2026-11-15\nApplication: https://pixelroute.example.org/opportunity/tt-syn-069",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "PixelRoute",
+          "url": "https://pixelroute.example.org/opportunity/tt-syn-069",
+          "title": "Machine Learning Intern \u2014 PixelRoute (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: PixelRoute\nProgram: Machine Learning Intern\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-070",
+      "category": "expired_opportunities",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "An old poster advertises a fellowship deadline from the previous intake. The organizer confirms the cohort is complete.",
+      "submitted_text": "Organization: SignalNest\nProgram: Cybersecurity Trainee\nDeadline: 2026-11-15\nApplication: https://signalnest.example.org/opportunity/tt-syn-070",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "SignalNest",
+          "url": "https://signalnest.example.org/opportunity/tt-syn-070",
+          "title": "Cybersecurity Trainee \u2014 SignalNest (Closed)",
+          "snippet": "Applications closed.",
+          "content_text": "Organization: SignalNest\nProgram: Cybersecurity Trainee\nDeadline: 2026-11-15\nApplications closed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-071",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster says the internship is paid, while the linked official terms state that it is unpaid.",
+      "submitted_text": "Organization: CopperLeaf AI\nProgram: Applied AI Certificate Cohort\nStipend: INR 15,000/month\nApplication: https://copperleafai.example.org/opportunity/tt-syn-071",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CopperLeaf AI",
+          "url": "https://copperleafai.example.org/opportunity/tt-syn-071",
+          "title": "Applied AI Certificate Cohort Official Terms",
+          "snippet": "Unpaid internship.",
+          "content_text": "Organization: CopperLeaf AI\nProgram: Applied AI Certificate Cohort\nStipend: unpaid",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-072",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The announcement gives a 30 June deadline, but the official application page for the same cohort says 15 June.",
+      "submitted_text": "Organization: CodeHarbor\nProgram: Young Researchers Grant\nDeadline: 2027-06-30\nApplication: https://codeharbor.example.org/opportunity/tt-syn-072",
+      "expected_verdict": "mixed_evidence",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "CodeHarbor",
+          "url": "https://codeharbor.example.org/opportunity/tt-syn-072",
+          "title": "Young Researchers Grant Application Page",
+          "snippet": "Deadline 15 June 2027.",
+          "content_text": "Organization: CodeHarbor\nProgram: Young Researchers Grant\nDeadline: 2027-06-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-073",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster claims no registration fee, but official terms list a mandatory fee for the same event.",
+      "submitted_text": "Organization: AsterWorks\nProgram: Python Developer Intern\nRegistration fee: None\nApplication: https://asterworks.example.org/opportunity/tt-syn-073",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "AsterWorks",
+          "url": "https://asterworks.example.org/opportunity/tt-syn-073",
+          "title": "Python Developer Intern Official Terms",
+          "snippet": "Mandatory fee INR 500.",
+          "content_text": "Organization: AsterWorks\nProgram: Python Developer Intern\nRegistration fee: INR 500",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-074",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The listing says remote worldwide, while official eligibility restricts applicants to residents of one country.",
+      "submitted_text": "Organization: Northstar Labs\nProgram: Machine Learning Intern\nLocation: Remote worldwide\nEligibility: Worldwide\nApplication: https://northstarlabs.example.org/opportunity/tt-syn-074",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Northstar Labs",
+          "url": "https://northstarlabs.example.org/opportunity/tt-syn-074",
+          "title": "Machine Learning Intern Official Eligibility",
+          "snippet": "Restricted to residents of India only.",
+          "content_text": "Organization: Northstar Labs\nProgram: Machine Learning Intern\nEligibility: Residents of India only",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-075",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The announcement promises a certificate from a university, while the university says it is not issuing or endorsing certificates for the program.",
+      "submitted_text": "Organization: BrightPath Foundation\nProgram: Cybersecurity Trainee\nCertificate issued by partner university.",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "BrightPath Foundation",
+          "url": "https://university.example.ac.in/notice/tt-syn-075",
+          "title": "University Notice",
+          "snippet": "Not issuing or endorsing certificates.",
+          "content_text": "University is not issuing or endorsing certificates for BrightPath Foundation Cybersecurity Trainee.",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-076",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster says the internship is paid, while the linked official terms state that it is unpaid.",
+      "submitted_text": "Organization: Vertex Learning Collective\nProgram: Research Assistant\nStipend: INR 15,000/month\nApplication: https://vertexlearningcollective.example.org/opportunity/tt-syn-076",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Vertex Learning Collective",
+          "url": "https://vertexlearningcollective.example.org/opportunity/tt-syn-076",
+          "title": "Research Assistant Official Terms",
+          "snippet": "Unpaid internship.",
+          "content_text": "Organization: Vertex Learning Collective\nProgram: Research Assistant\nStipend: unpaid",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-077",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The announcement gives a 30 June deadline, but the official application page for the same cohort says 15 June.",
+      "submitted_text": "Organization: DataSpring Institute\nProgram: QA Automation Intern\nDeadline: 2027-06-30\nApplication: https://dataspringinstitute.example.org/opportunity/tt-syn-077",
+      "expected_verdict": "mixed_evidence",
+      "expected_temporal_status": "current",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "DataSpring Institute",
+          "url": "https://dataspringinstitute.example.org/opportunity/tt-syn-077",
+          "title": "QA Automation Intern Application Page",
+          "snippet": "Deadline 15 June 2027.",
+          "content_text": "Organization: DataSpring Institute\nProgram: QA Automation Intern\nDeadline: 2027-06-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-078",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The poster claims no registration fee, but official terms list a mandatory fee for the same event.",
+      "submitted_text": "Organization: NovaGrid\nProgram: AI Research Fellow\nRegistration fee: None\nApplication: https://novagrid.example.org/opportunity/tt-syn-078",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "NovaGrid",
+          "url": "https://novagrid.example.org/opportunity/tt-syn-078",
+          "title": "AI Research Fellow Official Terms",
+          "snippet": "Mandatory fee INR 500.",
+          "content_text": "Organization: NovaGrid\nProgram: AI Research Fellow\nRegistration fee: INR 500",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-079",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The listing says remote worldwide, while official eligibility restricts applicants to residents of one country.",
+      "submitted_text": "Organization: LumenTrail\nProgram: Campus Innovation Fellow\nLocation: Remote worldwide\nEligibility: Worldwide\nApplication: https://lumentrail.example.org/opportunity/tt-syn-079",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "LumenTrail",
+          "url": "https://lumentrail.example.org/opportunity/tt-syn-079",
+          "title": "Campus Innovation Fellow Official Eligibility",
+          "snippet": "Restricted to residents of India only.",
+          "content_text": "Organization: LumenTrail\nProgram: Campus Innovation Fellow\nEligibility: Residents of India only",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-080",
+      "category": "contradictory_claims",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "The announcement promises a certificate from a university, while the university says it is not issuing or endorsing certificates for the program.",
+      "submitted_text": "Organization: Juniper Labs\nProgram: Full-Stack Development Intern\nCertificate issued by partner university.",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Juniper Labs",
+          "url": "https://university.example.ac.in/notice/tt-syn-080",
+          "title": "University Notice",
+          "snippet": "Not issuing or endorsing certificates.",
+          "content_text": "University is not issuing or endorsing certificates for Juniper Labs Full-Stack Development Intern.",
+          "source_type": "academic",
+          "authority_level": "tier_2_authoritative"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-081",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A screenshot in a student group names a scholarship and award amount but has no organizer URL, contact details or application link.",
+      "submitted_text": "Program: Research Assistant\nStipend: INR 20,000",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-082",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A startup social post announces an internship, but its website is temporarily unavailable and no independent records are found.",
+      "submitted_text": "Organization: KiteLine Research\nProgram: QA Automation Intern",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-083",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A poster lists a hackathon date and prize pool but omits rules, organizer identity and registration details.",
+      "submitted_text": "Organization: BlueKite Systems\nProgram: AI Research Fellow",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-084",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A forwarded message advertises a grant using a shortened URL that cannot be safely resolved.",
+      "submitted_text": "Organization: Riverstone Robotics\nProgram: Campus Innovation Fellow\nApplication: https://bit.ly/tt-syn-084",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-085",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A new community account announces free certification, but publishes no syllabus, issuer or credential policy.",
+      "submitted_text": "Organization: MapleStack\nProgram: Full-Stack Development Intern",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-086",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A screenshot in a student group names a scholarship and award amount but has no organizer URL, contact details or application link.",
+      "submitted_text": "Program: Emerging Developers Fellowship\nStipend: INR 20,000",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-087",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A startup social post announces an internship, but its website is temporarily unavailable and no independent records are found.",
+      "submitted_text": "Organization: CodeHarbor\nProgram: Rural Innovation Challenge",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-088",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A poster lists a hackathon date and prize pool but omits rules, organizer identity and registration details.",
+      "submitted_text": "Organization: AsterWorks\nProgram: Campus Tech Ambassador Program",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-089",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A forwarded message advertises a grant using a shortened URL that cannot be safely resolved.",
+      "submitted_text": "Organization: Northstar Labs\nProgram: Climate Technology Hackathon\nApplication: https://bit.ly/tt-syn-089",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-090",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A new community account announces free certification, but publishes no syllabus, issuer or credential policy.",
+      "submitted_text": "Organization: BrightPath Foundation\nProgram: Digital Skills Internship",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "TT-SYN-091",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The same press release appears on the organizer's site and six newswire mirrors with identical wording and publication time.",
+      "submitted_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None\nApplication: https://mosaicware.example.org/opportunity/tt-syn-091",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mosaicware.example.org/opportunity/tt-syn-091",
+          "title": "Emerging Developers Fellowship \u2014 MosaicWare",
+          "snippet": "Original press release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mirror-1.example.net/tt-syn-091",
+          "title": "Press Release Mirror 1",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mirror-2.example.net/tt-syn-091",
+          "title": "Press Release Mirror 2",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mirror-3.example.net/tt-syn-091",
+          "title": "Press Release Mirror 3",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mirror-4.example.net/tt-syn-091",
+          "title": "Press Release Mirror 4",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mirror-5.example.net/tt-syn-091",
+          "title": "Press Release Mirror 5",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "MosaicWare",
+          "url": "https://mirror-6.example.net/tt-syn-091",
+          "title": "Press Release Mirror 6",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: MosaicWare\nProgram: Emerging Developers Fellowship\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-092",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "Three student portals repost an event notice copied from one organizer page, including the same typo and image.",
+      "submitted_text": "Organization: Cedar Analytics\nProgram: Rural Innovation Challenge\nApplication fee: None\nApplication: https://cedaranalytics.example.org/opportunity/tt-syn-092",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Cedar Analytics",
+          "url": "https://cedaranalytics.example.org/opportunity/tt-syn-092",
+          "title": "Rural Innovation Challenge \u2014 Cedar Analytics",
+          "snippet": "Original notice.",
+          "content_text": "Organization: Cedar Analytics\nProgram: Rural Innovation Challenge\nApplication fee: None",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "Cedar Analytics",
+          "url": "https://portal-1.example.net/tt-syn-092",
+          "title": "Student Portal 1",
+          "snippet": "Reposted notice.",
+          "content_text": "Organization: Cedar Analytics\nProgram: Rural Innovation Challenge\nApplication fee: None",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        },
+        {
+          "keyword": "Cedar Analytics",
+          "url": "https://portal-2.example.net/tt-syn-092",
+          "title": "Student Portal 2",
+          "snippet": "Reposted notice.",
+          "content_text": "Organization: Cedar Analytics\nProgram: Rural Innovation Challenge\nApplication fee: None",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        },
+        {
+          "keyword": "Cedar Analytics",
+          "url": "https://portal-3.example.net/tt-syn-092",
+          "title": "Student Portal 3",
+          "snippet": "Reposted notice.",
+          "content_text": "Organization: Cedar Analytics\nProgram: Rural Innovation Challenge\nApplication fee: None",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-093",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A recruitment blog republishes an employer's job description verbatim but adds a different application link.",
+      "submitted_text": "Organization: OpenField Technologies\nProgram: Campus Tech Ambassador Program\nStipend: INR 15,000/month\nApplication: https://blog-repost-openfieldtechnologies.example.net/apply",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "OpenField Technologies",
+          "url": "https://openfieldtechnologies.example.org/opportunity/tt-syn-093",
+          "title": "Campus Tech Ambassador Program \u2014 OpenField Technologies",
+          "snippet": "Official listing.",
+          "content_text": "Organization: OpenField Technologies\nProgram: Campus Tech Ambassador Program\nStipend: INR 15,000/month",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-094",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "Several regional websites republish a scholarship announcement from one press release without adding reporting.",
+      "submitted_text": "Organization: PrismForge\nProgram: Climate Technology Hackathon\nStipend: INR 10,000/month\nApplication: https://prismforge.example.org/opportunity/tt-syn-094",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "PrismForge",
+          "url": "https://prismforge.example.org/opportunity/tt-syn-094",
+          "title": "Climate Technology Hackathon \u2014 PrismForge",
+          "snippet": "Official press release.",
+          "content_text": "Organization: PrismForge\nProgram: Climate Technology Hackathon\nStipend: INR 10,000/month",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "PrismForge",
+          "url": "https://regional-1.example.net/tt-syn-094",
+          "title": "Regional Site 1",
+          "snippet": "Republished press release.",
+          "content_text": "Organization: PrismForge\nProgram: Climate Technology Hackathon\nStipend: INR 10,000/month",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "PrismForge",
+          "url": "https://regional-2.example.net/tt-syn-094",
+          "title": "Regional Site 2",
+          "snippet": "Republished press release.",
+          "content_text": "Organization: PrismForge\nProgram: Climate Technology Hackathon\nStipend: INR 10,000/month",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "PrismForge",
+          "url": "https://regional-3.example.net/tt-syn-094",
+          "title": "Regional Site 3",
+          "snippet": "Republished press release.",
+          "content_text": "Organization: PrismForge\nProgram: Climate Technology Hackathon\nStipend: INR 10,000/month",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-095",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A social post and two aggregator pages repeat the same unverified claim and link to one anonymous submission.",
+      "submitted_text": "Organization: Skybridge Digital\nProgram: Digital Skills Internship\nStipend: INR 25,000/month",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Skybridge Digital",
+          "url": "https://agg-1.example.net/tt-syn-095",
+          "title": "Aggregator 1",
+          "snippet": "Repeats anonymous post.",
+          "content_text": "Organization: Skybridge Digital\nProgram: Digital Skills Internship\nStipend: INR 25,000/month",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        },
+        {
+          "keyword": "Skybridge Digital",
+          "url": "https://agg-2.example.net/tt-syn-095",
+          "title": "Aggregator 2",
+          "snippet": "Repeats anonymous post.",
+          "content_text": "Organization: Skybridge Digital\nProgram: Digital Skills Internship\nStipend: INR 25,000/month",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-096",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "The same press release appears on the organizer's site and six newswire mirrors with identical wording and publication time.",
+      "submitted_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None\nApplication: https://terrabyte.example.org/opportunity/tt-syn-096",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "TerraByte",
+          "url": "https://terrabyte.example.org/opportunity/tt-syn-096",
+          "title": "Data Analyst Intern \u2014 TerraByte",
+          "snippet": "Original press release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "TerraByte",
+          "url": "https://mirror-1.example.net/tt-syn-096",
+          "title": "Press Release Mirror 1",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "TerraByte",
+          "url": "https://mirror-2.example.net/tt-syn-096",
+          "title": "Press Release Mirror 2",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "TerraByte",
+          "url": "https://mirror-3.example.net/tt-syn-096",
+          "title": "Press Release Mirror 3",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "TerraByte",
+          "url": "https://mirror-4.example.net/tt-syn-096",
+          "title": "Press Release Mirror 4",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "TerraByte",
+          "url": "https://mirror-5.example.net/tt-syn-096",
+          "title": "Press Release Mirror 5",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "TerraByte",
+          "url": "https://mirror-6.example.net/tt-syn-096",
+          "title": "Press Release Mirror 6",
+          "snippet": "Identical syndicated release.",
+          "content_text": "Organization: TerraByte\nProgram: Data Analyst Intern\nStipend: INR 15,000/month\nApplication fee: None",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-097",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "Three student portals repost an event notice copied from one organizer page, including the same typo and image.",
+      "submitted_text": "Organization: KiteLine Research\nProgram: Frontend Engineering Intern\nApplication fee: None\nApplication: https://kitelineresearch.example.org/opportunity/tt-syn-097",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "KiteLine Research",
+          "url": "https://kitelineresearch.example.org/opportunity/tt-syn-097",
+          "title": "Frontend Engineering Intern \u2014 KiteLine Research",
+          "snippet": "Original notice.",
+          "content_text": "Organization: KiteLine Research\nProgram: Frontend Engineering Intern\nApplication fee: None",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "KiteLine Research",
+          "url": "https://portal-1.example.net/tt-syn-097",
+          "title": "Student Portal 1",
+          "snippet": "Reposted notice.",
+          "content_text": "Organization: KiteLine Research\nProgram: Frontend Engineering Intern\nApplication fee: None",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        },
+        {
+          "keyword": "KiteLine Research",
+          "url": "https://portal-2.example.net/tt-syn-097",
+          "title": "Student Portal 2",
+          "snippet": "Reposted notice.",
+          "content_text": "Organization: KiteLine Research\nProgram: Frontend Engineering Intern\nApplication fee: None",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        },
+        {
+          "keyword": "KiteLine Research",
+          "url": "https://portal-3.example.net/tt-syn-097",
+          "title": "Student Portal 3",
+          "snippet": "Reposted notice.",
+          "content_text": "Organization: KiteLine Research\nProgram: Frontend Engineering Intern\nApplication fee: None",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-098",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "scenario_source": "A recruitment blog republishes an employer's job description verbatim but adds a different application link.",
+      "submitted_text": "Organization: BlueKite Systems\nProgram: Cloud Support Intern\nStipend: INR 15,000/month\nApplication: https://blog-repost-bluekitesystems.example.net/apply",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "BlueKite Systems",
+          "url": "https://bluekitesystems.example.org/opportunity/tt-syn-098",
+          "title": "Cloud Support Intern \u2014 BlueKite Systems",
+          "snippet": "Official listing.",
+          "content_text": "Organization: BlueKite Systems\nProgram: Cloud Support Intern\nStipend: INR 15,000/month",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-099",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "Several regional websites republish a scholarship announcement from one press release without adding reporting.",
+      "submitted_text": "Organization: Riverstone Robotics\nProgram: Product Design Intern\nStipend: INR 10,000/month\nApplication: https://riverstonerobotics.example.org/opportunity/tt-syn-099",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "Riverstone Robotics",
+          "url": "https://riverstonerobotics.example.org/opportunity/tt-syn-099",
+          "title": "Product Design Intern \u2014 Riverstone Robotics",
+          "snippet": "Official press release.",
+          "content_text": "Organization: Riverstone Robotics\nProgram: Product Design Intern\nStipend: INR 10,000/month",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        },
+        {
+          "keyword": "Riverstone Robotics",
+          "url": "https://regional-1.example.net/tt-syn-099",
+          "title": "Regional Site 1",
+          "snippet": "Republished press release.",
+          "content_text": "Organization: Riverstone Robotics\nProgram: Product Design Intern\nStipend: INR 10,000/month",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "Riverstone Robotics",
+          "url": "https://regional-2.example.net/tt-syn-099",
+          "title": "Regional Site 2",
+          "snippet": "Republished press release.",
+          "content_text": "Organization: Riverstone Robotics\nProgram: Product Design Intern\nStipend: INR 10,000/month",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        },
+        {
+          "keyword": "Riverstone Robotics",
+          "url": "https://regional-3.example.net/tt-syn-099",
+          "title": "Regional Site 3",
+          "snippet": "Republished press release.",
+          "content_text": "Organization: Riverstone Robotics\nProgram: Product Design Intern\nStipend: INR 10,000/month",
+          "source_type": "news",
+          "authority_level": "tier_3_reputable"
+        }
+      ]
+    },
+    {
+      "id": "TT-SYN-100",
+      "category": "copied_syndicated",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "scenario_source": "A social post and two aggregator pages repeat the same unverified claim and link to one anonymous submission.",
+      "submitted_text": "Organization: MapleStack\nProgram: Backend Developer Intern\nStipend: INR 25,000/month",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": [],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": [
+        {
+          "keyword": "MapleStack",
+          "url": "https://agg-1.example.net/tt-syn-100",
+          "title": "Aggregator 1",
+          "snippet": "Repeats anonymous post.",
+          "content_text": "Organization: MapleStack\nProgram: Backend Developer Intern\nStipend: INR 25,000/month",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        },
+        {
+          "keyword": "MapleStack",
+          "url": "https://agg-2.example.net/tt-syn-100",
+          "title": "Aggregator 2",
+          "snippet": "Repeats anonymous post.",
+          "content_text": "Organization: MapleStack\nProgram: Backend Developer Intern\nStipend: INR 25,000/month",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        }
+      ]
+    }
+  ]
+}

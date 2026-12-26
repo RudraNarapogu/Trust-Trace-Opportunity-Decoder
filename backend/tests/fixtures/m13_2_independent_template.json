@@ -1,0 +1,46 @@
+{
+  "dataset_type": "m13_2_independent_holdout_template",
+  "disclaimer": "Empty template for 100 independently labelled real-world opportunities. Record ground truth and supporting sources BEFORE running TrustTrace; do NOT tune rules against the holdout split.",
+  "reference_date": "2026-12-26",
+  "target_quotas": {
+    "genuine_opportunities": 25,
+    "fraudulent_opportunities": 20,
+    "impersonation": 15,
+    "expired_opportunities": 10,
+    "contradictory_claims": 10,
+    "insufficient_public_evidence": 10,
+    "copied_syndicated_announcements": 10
+  },
+  "total_target": 100,
+  "example_case_schema": {
+    "id": "holdout_001",
+    "category": "genuine_opportunities",
+    "split": "holdout_test",
+    "is_legitimate": true,
+    "submitted_text": "<paste raw opportunity announcement text or OCR text>",
+    "source_collected_from": "<whatsapp|telegram|email|linkedin|college_group|web>",
+    "ground_truth_verdict": "<supported|mixed_evidence|contradicted|needs_verification|insufficient_evidence|high_risk>",
+    "expected_verdict": "<same as ground_truth_verdict>",
+    "expected_temporal_status": "<current|upcoming|expired|unknown>",
+    "ground_truth_sources": [
+      {
+        "url": "https://official.example/announcement",
+        "retrieved_date": "2026-12-26",
+        "supports_or_contradicts": "supporting"
+      }
+    ],
+    "expected_claim_types": ["organization", "role", "stipend", "deadline", "application_url"],
+    "expected_field_values": {
+      "organization": "...",
+      "stipend": "...",
+      "deadline": "YYYY-MM-DD"
+    },
+    "expected_claim_statuses": {
+      "organization": "verified",
+      "stipend": "verified",
+      "application_url": "verified"
+    },
+    "notes": "<why this label was assigned; independent reviewer initials>"
+  },
+  "cases": []
+}

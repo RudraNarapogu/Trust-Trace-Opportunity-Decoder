@@ -1,0 +1,13 @@
+[project]
+name = "trusttrace-backend"
+version = "0.1.0"
+description = "Evidence-based digital opportunity verification engine."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v -m 'not live'"
+markers = [
+    "live: requires external internet access and TAVILY_API_KEY",
+]

@@ -1,0 +1,7 @@
+-r base.txt
+httpx>=0.27.0,<1.0.0
+beautifulsoup4>=4.12.3,<5.0.0
+# Milestone 4 / M11.1 (PDF / OCR extraction):
+pymupdf>=1.24.0,<3.0.0
+pillow>=10.4.0,<14.0.0
+pytesseract>=0.3.13,<1.0.0

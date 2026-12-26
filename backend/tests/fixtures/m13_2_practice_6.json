@@ -1,0 +1,172 @@
+{
+  "dataset_type": "practice_synthetic_only",
+  "counts_toward_real_holdout_quota": false,
+  "disclaimer": "6 illustrative synthetic practice cases (TT-001 to TT-006) for verifying the labelling schema and workflow. Do NOT count toward the 100-case real-world M13.2 holdout dataset or treat as production accuracy.",
+  "reference_date": "2026-12-26",
+  "cases": [
+    {
+      "id": "TT-001",
+      "category": "genuine",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "submitted_text": "Organization: Microsoft\nRole: Software Engineering Intern\nDeadline: 2027-02-15\nApplication: https://careers.microsoft.com/students/us/en/swe-intern",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "Microsoft",
+        "deadline": "2027-02-15"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "role": "verified",
+        "deadline": "verified",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "Microsoft",
+          "url": "https://careers.microsoft.com/students/us/en/swe-intern",
+          "title": "Software Engineering Intern — Microsoft Careers",
+          "snippet": "Official Microsoft Software Engineering Intern listing.",
+          "content_text": "Organization: Microsoft\nRole: Software Engineering Intern\nDeadline: 2027-02-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-002",
+      "category": "fraudulent",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "submitted_text": "Organization: Global Tech Careers\nRole: AI Engineer Intern\nRegistration fee: INR 999\nGuaranteed job after paying INR 999 via personal UPI account.\nApplication: https://global-tech-upi-pay.example/register",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url"],
+      "expected_field_values": {
+        "organization": "Global Tech Careers",
+        "registration_fee": "999 INR"
+      },
+      "expected_claim_statuses": {
+        "organization": "unverified",
+        "registration_fee": "unverified"
+      },
+      "candidates": []
+    },
+    {
+      "id": "TT-003",
+      "category": "genuine",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "submitted_text": "Organization: Google\nProgram: Google Developer Groups on Campus\nClaim: Student community and developer activities.",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role"],
+      "expected_field_values": {
+        "organization": "Google"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "role": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "Google",
+          "url": "https://developers.google.com/community/gdg",
+          "title": "Google Developer Groups on Campus",
+          "snippet": "Official Google developer community documentation.",
+          "content_text": "Organization: Google\nProgram: Google Developer Groups on Campus\nStudent community and developer activities.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-004",
+      "category": "impersonation",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "submitted_text": "Organization: Microsoft\nProgram: Official National AI Hackathon 2027\nApplication: https://microsoft-ai-hackathon-promo.example/apply\nRegistration fee: INR 499",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url"],
+      "expected_field_values": {
+        "organization": "Microsoft",
+        "registration_fee": "499 INR"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "application_url": "contradicted"
+      },
+      "candidates": [
+        {
+          "keyword": "Microsoft",
+          "url": "https://microsoft.com/events",
+          "title": "Microsoft Official Events",
+          "snippet": "Official Microsoft events directory.",
+          "content_text": "Organization: Microsoft\nOfficial events directory. No matching national AI hackathon listed.",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "TT-005",
+      "category": "contradictory",
+      "split": "practice_only",
+      "is_legitimate": false,
+      "submitted_text": "Organization: LearnPro Academy\nProgram: Government-recognized AI certification\nEligibility: Open to college students",
+      "expected_verdict": "mixed_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "eligibility"],
+      "expected_field_values": {
+        "organization": "LearnPro Academy"
+      },
+      "expected_claim_statuses": {
+        "organization": "unverified",
+        "role": "unverified"
+      },
+      "candidates": [
+        {
+          "keyword": "LearnPro Academy",
+          "url": "https://learnpro-academy.example/courses/ai-cert",
+          "title": "LearnPro Academy AI Course",
+          "snippet": "Commercial AI course; no government recognition listed.",
+          "content_text": "Organization: LearnPro Academy\nAI course available online. Not affiliated with or accredited by any government body.",
+          "source_type": "unknown",
+          "authority_level": "tier_5_unknown"
+        }
+      ]
+    },
+    {
+      "id": "TT-006",
+      "category": "insufficient_public_evidence",
+      "split": "practice_only",
+      "is_legitimate": true,
+      "submitted_text": "Organization: BrightFuture Foundation\nProgram: BrightFuture Scholarship 2027\nStipend: INR 50,000\nEligibility: Undergraduate students",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "eligibility"],
+      "expected_field_values": {
+        "organization": "BrightFuture Foundation",
+        "stipend": "50000 INR"
+      },
+      "expected_claim_statuses": {
+        "organization": "unverified",
+        "stipend": "unverified"
+      },
+      "candidates": [
+        {
+          "keyword": "BrightFuture Foundation",
+          "url": "https://instagram.com/brightfuture-post",
+          "title": "BrightFuture ₹50,000 scholarship",
+          "snippet": "Social media announcement only; official website unavailable.",
+          "content_text": "Organization: BrightFuture Foundation\nScholarship announcement on social media only.",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        }
+      ]
+    }
+  ]
+}

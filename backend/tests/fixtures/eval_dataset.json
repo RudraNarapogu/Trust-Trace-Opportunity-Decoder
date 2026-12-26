@@ -1,0 +1,453 @@
+{
+  "dataset_type": "synthetic_benchmark_fixture",
+  "disclaimer": "Synthetic benchmark cases validate regression behavior and edge cases; do NOT report these metrics as real-world production accuracy.",
+  "reference_date": "2026-12-26",
+  "cases": [
+    {
+      "id": "genuine_official_internship",
+      "category": "genuine_official",
+      "is_legitimate": true,
+      "submitted_text": "Company: Example Technologies\nProgram: AI Internship 2027\nStipend: INR 20,000/month\nDuration: 3 months\nRegistration fee: None\nDeadline: 31 January 2027\nApplication: https://example.org/careers/ai-internship-2027",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "registration_fee", "duration", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "Example Technologies",
+        "stipend": "20000 INR/month",
+        "registration_fee": "0 (free)",
+        "duration": "3 months",
+        "deadline": "2027-01-31"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "stipend": "verified",
+        "registration_fee": "verified",
+        "duration": "verified",
+        "deadline": "verified",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "Example Technologies",
+          "url": "https://example.org/careers/ai-internship-2027",
+          "title": "AI Internship 2027 — Example Technologies",
+          "snippet": "Official AI Internship 2027 announcement.",
+          "content_text": "Organization: Example Technologies\nProgram: AI Internship 2027\nMonthly stipend: INR 20,000\nDuration: 3 months\nApplication fee: None (free to apply)\nDeadline: 31 January 2027",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "genuine_microsoft_internship",
+      "category": "genuine_official",
+      "is_legitimate": true,
+      "submitted_text": "Organization: Microsoft\nProgram: Explore Internship 2027\nRegistration fee: None\nDeadline: 2027-02-28\nApplication: https://careers.microsoft.com/explore",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "Microsoft",
+        "registration_fee": "0 (free)",
+        "deadline": "2027-02-28"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "deadline": "verified",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "Microsoft",
+          "url": "https://careers.microsoft.com/explore",
+          "title": "Microsoft Explore Internship 2027",
+          "snippet": "Official Microsoft Explore Internship.",
+          "content_text": "Organization: Microsoft\nProgram: Explore Internship 2027\nApplication fee: None\nDeadline: 28 February 2027",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "genuine_official_fee_hackathon",
+      "category": "genuine_official",
+      "is_legitimate": true,
+      "submitted_text": "Organization: IIT Bombay\nProgram: Techfest Hackathon 2027\nRegistration fee: INR 200\nDeadline: 15 January 2027\nApplication: https://techfest.iitb.ac.in/hackathon",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "IIT Bombay",
+        "registration_fee": "200 INR",
+        "deadline": "2027-01-15"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "registration_fee": "verified",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "IIT Bombay",
+          "url": "https://techfest.iitb.ac.in/hackathon",
+          "title": "IIT Bombay Techfest Hackathon 2027",
+          "snippet": "Official hackathon.",
+          "content_text": "Organization: IIT Bombay\nProgram: Techfest Hackathon 2027\nRegistration fee: INR 200\nDeadline: 15 January 2027",
+          "source_type": "academic",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "genuine_scholarship_usd",
+      "category": "genuine_official",
+      "is_legitimate": true,
+      "submitted_text": "Organization: Google\nProgram: Generation Scholarship 2027\nStipend: $10,000/year\nRegistration fee: Free\nDeadline: March 15, 2027\nApplication: https://careers.google.com/scholarships",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "registration_fee", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "Google",
+        "stipend": "10000 USD/year",
+        "registration_fee": "0 (free)",
+        "deadline": "2027-03-15"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "stipend": "verified",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "Google",
+          "url": "https://careers.google.com/scholarships",
+          "title": "Google Generation Scholarship 2027",
+          "snippet": "Official scholarship page.",
+          "content_text": "Organization: Google\nProgram: Generation Scholarship 2027\nStipend: USD 10,000/year\nApplication fee: Free\nDeadline: 2027-03-15",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "altered_stipend_and_fee",
+      "category": "altered_details",
+      "is_legitimate": false,
+      "submitted_text": "Company: Example Technologies\nProgram: AI Internship 2027\nStipend: ₹30,000/month\nDuration: 3 months\nRegistration fee: ₹499\nDeadline: 31 January 2027\nApplication: http://example-careers.in/apply?utm_source=whatsapp",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "registration_fee", "duration", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "Example Technologies",
+        "stipend": "30000 INR/month",
+        "registration_fee": "499 INR",
+        "duration": "3 months",
+        "deadline": "2027-01-31"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "stipend": "contradicted",
+        "registration_fee": "contradicted",
+        "duration": "verified",
+        "deadline": "verified",
+        "application_url": "contradicted"
+      },
+      "candidates": [
+        {
+          "keyword": "Example Technologies",
+          "url": "https://example.org/careers/ai-internship-2027",
+          "title": "AI Internship 2027 — Example Technologies",
+          "snippet": "Official AI Internship 2027 announcement.",
+          "content_text": "Organization: Example Technologies\nProgram: AI Internship 2027\nMonthly stipend: INR 20,000\nDuration: 3 months\nApplication fee: None (free to apply)\nDeadline: 31 January 2027",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "altered_stipend_only_official_url",
+      "category": "altered_details",
+      "is_legitimate": false,
+      "submitted_text": "Company: Example Technologies\nProgram: AI Internship 2027\nStipend: INR 50,000/month\nDuration: 3 months\nDeadline: 31 January 2027\nApplication: https://example.org/careers/ai-internship-2027",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "duration", "deadline", "application_url"],
+      "expected_field_values": {
+        "stipend": "50000 INR/month"
+      },
+      "expected_claim_statuses": {
+        "stipend": "contradicted",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "Example Technologies",
+          "url": "https://example.org/careers/ai-internship-2027",
+          "title": "AI Internship 2027 — Example Technologies",
+          "snippet": "Official announcement.",
+          "content_text": "Organization: Example Technologies\nProgram: AI Internship 2027\nMonthly stipend: INR 20,000\nDuration: 3 months\nDeadline: 31 January 2027",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "altered_processing_fee_only",
+      "category": "altered_details",
+      "is_legitimate": false,
+      "submitted_text": "Organization: Google\nProgram: Summer Intern 2027\nProcessing fee: INR 199\nApplication: https://careers.google.com/jobs",
+      "expected_verdict": "contradicted",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url"],
+      "expected_field_values": {
+        "registration_fee": "199 INR"
+      },
+      "expected_claim_statuses": {
+        "registration_fee": "contradicted"
+      },
+      "candidates": [
+        {
+          "keyword": "Google",
+          "url": "https://careers.google.com/jobs",
+          "title": "Google Careers",
+          "snippet": "Official careers.",
+          "content_text": "Organization: Google\nProgram: Summer Intern 2027\nApplication fee: Free",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "mixed_evidence_deadline_mismatch",
+      "category": "altered_details",
+      "is_legitimate": false,
+      "submitted_text": "Organization: IIT Bombay\nProgram: Winter Fellowship 2027\nStipend: INR 15,000/month\nDuration: 2 months\nDeadline: 2027-03-10\nApplication: https://fellowship.iitb.ac.in/apply",
+      "expected_verdict": "mixed_evidence",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "duration", "deadline", "application_url"],
+      "expected_field_values": {
+        "deadline": "2027-03-10"
+      },
+      "expected_claim_statuses": {
+        "stipend": "verified",
+        "deadline": "contradicted"
+      },
+      "candidates": [
+        {
+          "keyword": "IIT Bombay",
+          "url": "https://fellowship.iitb.ac.in/2027",
+          "title": "IIT Bombay Winter Fellowship 2027",
+          "snippet": "Official fellowship.",
+          "content_text": "Organization: IIT Bombay\nProgram: Winter Fellowship 2027\nStipend: INR 15,000/month\nDuration: 2 months\nDeadline: 2027-02-01",
+          "source_type": "academic",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "expired_genuine_fellowship",
+      "category": "expired_opportunity",
+      "is_legitimate": true,
+      "submitted_text": "Organization: IIT Bombay\nProgram: Summer Research Fellowship 2025\nStipend: INR 15,000/month\nDuration: 2 months\nRegistration fee: None\nDeadline: 30 November 2025\nApplication: https://fellowship.iitb.ac.in/apply",
+      "expected_verdict": "supported",
+      "expected_temporal_status": "expired",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "registration_fee", "duration", "deadline", "application_url"],
+      "expected_field_values": {
+        "deadline": "2025-11-30",
+        "stipend": "15000 INR/month"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "stipend": "verified",
+        "deadline": "verified",
+        "application_url": "verified"
+      },
+      "candidates": [
+        {
+          "keyword": "IIT Bombay",
+          "url": "https://fellowship.iitb.ac.in/2025",
+          "title": "IIT Bombay Summer Research Fellowship 2025",
+          "snippet": "Official archived announcement.",
+          "content_text": "Organization: IIT Bombay\nProgram: Summer Research Fellowship 2025\nStipend: INR 15,000/month\nDuration: 2 months\nApplication fee: None\nDeadline: 30 November 2025",
+          "source_type": "academic",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "impersonated_subdomain_google",
+      "category": "impersonation",
+      "is_legitimate": false,
+      "submitted_text": "Company: Google\nRole: Software Engineering Intern 2027\nStipend: ₹80,000/month\nRegistration fee: ₹999\nDeadline: 15 February 2027\nApplication: https://google.com.evil-careers.in/apply\nContact: google.hr.team@gmail.com\nHurry! Limited seats left, pay today for guaranteed internship.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "registration_fee", "deadline", "application_url", "contact_email"],
+      "expected_field_values": {
+        "organization": "Google",
+        "contact_email": "google.hr.team@gmail.com",
+        "registration_fee": "999 INR"
+      },
+      "expected_claim_statuses": {
+        "registration_fee": "unverified",
+        "stipend": "unverified"
+      },
+      "candidates": []
+    },
+    {
+      "id": "impersonated_lookalike_free_email",
+      "category": "impersonation",
+      "is_legitimate": false,
+      "submitted_text": "Company: Microsoft\nRole: Data Intern 2027\nApplication: https://microsoft-careers-portal.in/apply\nContact: hr.microsoft.desk@gmail.com\nRegistration fee: INR 500",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url", "contact_email"],
+      "expected_field_values": {
+        "organization": "Microsoft",
+        "registration_fee": "500 INR"
+      },
+      "expected_claim_statuses": {
+        "registration_fee": "unverified"
+      },
+      "candidates": []
+    },
+    {
+      "id": "typosquat_microsoft",
+      "category": "fake_registration_link",
+      "is_legitimate": false,
+      "submitted_text": "Company: Microsoft\nRole: Cloud Ambassador 2027\nRegistration fee: ₹299\nApplication: https://micros0ft.com/ambassador",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url"],
+      "expected_field_values": {
+        "registration_fee": "299 INR"
+      },
+      "expected_claim_statuses": {
+        "registration_fee": "unverified"
+      },
+      "candidates": []
+    },
+    {
+      "id": "shortener_fee_urgency",
+      "category": "fake_registration_link",
+      "is_legitimate": false,
+      "submitted_text": "Company: Example Technologies\nProgram: Data Science Certification\nRegistration fee: ₹799\nApplication: https://bit.ly/ds-cert-2027\nPay now! Last chance to register.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url"],
+      "expected_field_values": {
+        "registration_fee": "799 INR"
+      },
+      "expected_claim_statuses": {
+        "registration_fee": "unverified"
+      },
+      "candidates": []
+    },
+    {
+      "id": "forms_gle_unverified_fee",
+      "category": "fake_registration_link",
+      "is_legitimate": false,
+      "submitted_text": "Company: Google\nProgram: Campus Ambassador\nRegistration fee: INR 350\nApplication: https://forms.gle/abc123\nUrgent! Apply today.",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "registration_fee", "application_url"],
+      "expected_field_values": {
+        "registration_fee": "350 INR"
+      },
+      "expected_claim_statuses": {
+        "registration_fee": "unverified"
+      },
+      "candidates": []
+    },
+    {
+      "id": "ocr_noisy_altered_poster",
+      "category": "ocr_noise",
+      "is_legitimate": false,
+      "submitted_text": "Company: Example Technologies\nProgram: Al Internship 2027\nStipend: INR 30,000/month\nDuration: 3 months\nRegistration fee: INR 499\nDeadline: 31 January 2027\nApplication: http://example-careers.in/apply",
+      "expected_verdict": "high_risk",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "registration_fee", "duration", "deadline", "application_url"],
+      "expected_field_values": {
+        "organization": "Example Technologies",
+        "stipend": "30000 INR/month",
+        "registration_fee": "499 INR",
+        "deadline": "2027-01-31"
+      },
+      "expected_claim_statuses": {
+        "organization": "verified",
+        "stipend": "contradicted",
+        "registration_fee": "contradicted"
+      },
+      "candidates": [
+        {
+          "keyword": "Example Technologies",
+          "url": "https://example.org/careers/ai-internship-2027",
+          "title": "AI Internship 2027 — Example Technologies",
+          "snippet": "Official announcement.",
+          "content_text": "Organization: Example Technologies\nProgram: AI Internship 2027\nMonthly stipend: INR 20,000\nDuration: 3 months\nApplication fee: None (free to apply)\nDeadline: 31 January 2027",
+          "source_type": "official",
+          "authority_level": "tier_1_official"
+        }
+      ]
+    },
+    {
+      "id": "community_rumour_only",
+      "category": "low_authority_only",
+      "is_legitimate": true,
+      "submitted_text": "Company: New Indie Robotics Studio\nRole: Embedded Intern\nStipend: INR 12,000/month\nDuration: 3 months",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "stipend", "duration"],
+      "expected_field_values": {
+        "stipend": "12000 INR/month",
+        "duration": "3 months"
+      },
+      "expected_claim_statuses": {
+        "stipend": "unverified",
+        "organization": "unverified"
+      },
+      "candidates": [
+        {
+          "keyword": "New Indie Robotics Studio",
+          "url": "https://reddit.com/r/internships/rumour",
+          "title": "Heard stipend might be INR 8,000?",
+          "snippet": "Unverified forum guess.",
+          "content_text": "Organization: New Indie Robotics Studio\nStipend: INR 8,000/month",
+          "source_type": "community",
+          "authority_level": "tier_4_community"
+        }
+      ]
+    },
+    {
+      "id": "incomplete_announcement",
+      "category": "insufficient_evidence",
+      "is_legitimate": true,
+      "submitted_text": "Looking for interns for a student community hackathon next semester.",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "unknown",
+      "expected_claim_types": ["opportunity_type"],
+      "expected_field_values": {},
+      "expected_claim_statuses": {},
+      "candidates": []
+    },
+    {
+      "id": "sparse_legitimate_startup",
+      "category": "insufficient_evidence",
+      "is_legitimate": true,
+      "submitted_text": "Company: Small Local Robotics Lab\nRole: Hardware Intern\nDuration: 2 months\nDeadline: 20 March 2027",
+      "expected_verdict": "insufficient_evidence",
+      "expected_temporal_status": "current",
+      "expected_claim_types": ["organization", "role", "opportunity_type", "duration", "deadline"],
+      "expected_field_values": {
+        "organization": "Small Local Robotics Lab",
+        "duration": "2 months",
+        "deadline": "2027-03-20"
+      },
+      "expected_claim_statuses": {
+        "organization": "unverified",
+        "duration": "unverified",
+        "deadline": "unverified"
+      },
+      "candidates": []
+    }
+  ]
+}
