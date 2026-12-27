@@ -1,0 +1,16 @@
+# TrustTrace — M14 Engine Remediation Register
+
+**Engine status:** `0.4.3-p0` remains **frozen** during M13.2 pilot and 100-case holdout validation.  
+Do **not** patch these items until M13.2 independent evaluation completes (or unless a new `0.4.4` milestone is explicitly authorized).
+
+---
+
+## Prioritized Engine Issues (Observed in Live Tavily QA)
+
+| ID | Priority | Issue | Exact Root Cause (Verified) | Proposed Fix (For M14) |
+| :--- | :---: | :--- | :--- | :--- |
+| **M14-1** | **P0** | **Social/UGC authority overestimation** | `backend/app/services/discovery/brave.py:24` classifies `linkedin.com` and `github.com` alongside `reuters.com`/`bbc.com` as `SourceType.NEWS` + `AuthorityLevel.TIER_3_REPUTABLE`, allowing arbitrary user posts (`linkedin.com/posts/...`) and personal GitHub repos to outweigh official or multiple supporting sources. | Downgrade `linkedin.com/posts/`, `linkedin.com/pulse/`, and user `github.com` repos to `SourceType.COMMUNITY` + `AuthorityLevel.TIER_4_COMMUNITY` (keep `github.com/<verified-org>` or official company pages separate). |
+| **M14-2** | **P0** | **False contradictions from unrelated / low-authority results** | `backend/app/services/matching/matcher.py` (`DURATION` / `STIPEND` comparators) accepts conflicting numbers from unrelated scam-warning pages (e.g. `actionfraud.police.uk` `"4 months"`) or low-authority social posts (`"3 years"`, `"10000 INR/month"`) without requiring claim-to-opportunity entity alignment or weighting against Tier-1 support. | Require organization/opportunity-context alignment on numeric/duration comparisons and prevent `TIER_4`/`TIER_5` or off-topic scam-advisory snippets from overriding `TIER_1` or multi-source consensus as `contradicted`. |
+| **M14-3** | **P1** | **Embedded HTML JSON & icon-font contamination** | `backend/app/services/extraction/html.py:222` strips `<script>`/`<style>`/`<head>`, but leaves inline JSON blobs inside attributes/visible DOM wrappers (e.g. Microsoft `pcsxConfig` JSON) and private-use Unicode glyphs (`\uE000–\uF8FF`). This leaked `"10 years"` into `duration` on `careers.microsoft.com`. | Filter JSON-config-like blocks and strip private-use Unicode icon-font codepoints (`\uE000–\uF8FF`) during HTML text compaction; add regression test with `pcsxConfig` fixture. |
+| **M14-4** | **P1** | **Citation metadata consistency** | `backend/app/services/matching/matcher.py:228-240` hashes synthetic excerpt text for `content_hash` (causing multiple `application_url` citations to share one hash) and falls back to raw URLs when `cand.title` is missing. | Surface `source_content_hash` consistently alongside excerpt hashes and normalize fallback titles cleanly. |
+| **M14-5** | **P2** | **Authority registry gaps** | `backend/app/services/source_registry/registry.py:66-86` seeds only 4 organizations (`Example Technologies`, `IIT Bombay`, `Google`, `Microsoft`), and `brave.py` does not recognize `.police.uk` / `outreachy.org`. Consequently `outreachy.org` and `actionfraud.police.uk` fall back to `TIER_5_UNKNOWN`. | Expand `SourceRegistry` / government domain rules (`*.police.uk` → `GOVERNMENT`/`TIER_2_AUTHORITATIVE`, `outreachy.org` → `OFFICIAL`/`TIER_1_OFFICIAL` when matched) without hardcoding test-only expectations. |
