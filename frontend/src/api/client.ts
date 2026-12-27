@@ -38,7 +38,15 @@ export class ApiError extends Error {
   }
 }
 
-export const API_BASE = "/api/v1";
+const configuredOrigin = (
+  import.meta.env.VITE_API_BASE_URL as string | undefined
+)
+  ?.trim()
+  .replace(/\/+$/, "");
+
+export const API_BASE = configuredOrigin
+  ? `${configuredOrigin}/api/v1`
+  : "/api/v1";
 
 function parseErrorPayload(
   status: number,

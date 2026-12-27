@@ -5,6 +5,7 @@ import type {
   TruthStatus,
   Verdict,
 } from "../api/reportTypes";
+import { formatAuthorityPlain } from "../explanation/studentExplanation";
 import {
   AUTHORITY_LABELS,
   RELATION_META,
@@ -52,8 +53,16 @@ export function TemporalBadge({ status }: { status: TemporalStatus }) {
   );
 }
 
-export function AuthorityBadge({ level }: { level: AuthorityLevel }) {
-  const label = AUTHORITY_LABELS[level] ?? level;
+export function AuthorityBadge({
+  level,
+  technicalMode = true,
+}: {
+  level: AuthorityLevel;
+  technicalMode?: boolean;
+}) {
+  const label = technicalMode
+    ? AUTHORITY_LABELS[level] ?? level
+    : formatAuthorityPlain(level);
   const strong = level === "tier_1_official" || level === "tier_2_authoritative";
   return (
     <span

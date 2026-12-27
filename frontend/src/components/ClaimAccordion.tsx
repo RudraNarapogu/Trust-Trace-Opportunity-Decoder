@@ -8,7 +8,13 @@ type ClaimFilter = "all" | TruthStatus;
 
 const INITIAL_CITATIONS_SHOWN = 3;
 
-export function ClaimAccordion({ claims }: { claims: ReportClaim[] }) {
+export function ClaimAccordion({
+  claims,
+  technicalMode = false,
+}: {
+  claims: ReportClaim[];
+  technicalMode?: boolean;
+}) {
   const [filter, setFilter] = useState<ClaimFilter>("all");
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const [showAllCitations, setShowAllCitations] = useState<Record<string, boolean>>({});
@@ -34,11 +40,11 @@ export function ClaimAccordion({ claims }: { claims: ReportClaim[] }) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="text-base font-semibold text-slate-900">
-            Claim-by-Claim Results
+            {technicalMode ? "Claim-by-Claim Results" : "Details & Sources Checked"}
           </h2>
           <p className="mt-0.5 text-xs text-slate-500">
-            One verified claim never validates the entire announcement. Unverified means
-            insufficient evidence — not proof of fraud.
+            One verified detail never confirms the entire post. Unverified means
+            not enough public evidence was found — not proof of a scam.
           </p>
         </div>
 
@@ -126,7 +132,13 @@ export function ClaimAccordion({ claims }: { claims: ReportClaim[] }) {
                   <div className="flex shrink-0 items-center gap-3 text-xs text-slate-500">
                     <span>
                       {claim.evidence.length}{" "}
-                      {claim.evidence.length === 1 ? "citation" : "citations"}
+                      {technicalMode
+                        ? claim.evidence.length === 1
+                          ? "citation"
+                          : "citations"
+                        : claim.evidence.length === 1
+                          ? "source"
+                          : "sources"}
                     </span>
                     <span aria-hidden="true" className="text-slate-400">
                       {isOpen ? "▾" : "▸"}
@@ -150,7 +162,11 @@ export function ClaimAccordion({ claims }: { claims: ReportClaim[] }) {
                     ) : (
                       <div className="space-y-2">
                         {visibleCitations.map((cit, cIdx) => (
-                          <CitationCard key={`${key}-cit-${cIdx}`} citation={cit} />
+                          <CitationCard
+                            key={`${key}-cit-${cIdx}`}
+                            citation={cit}
+                            technicalMode={technicalMode}
+                          />
                         ))}
                         {hiddenCount > 0 && (
                           <button
